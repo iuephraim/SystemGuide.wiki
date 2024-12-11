@@ -1,3 +1,7 @@
+
+
+----
+
 # 01.	What is AOSENTM
 AOSENTM stands for ALQIMI’s Open Standards Environment. ALQIMI has built the AOSENTM platform, which is a fully containerized, big data platform consisting of over 30 fully integrated applications, microservices, data storage solutions, and machine learning and artificial intelligence (ML/AI) engines. AOSENTM is built upon open standards and is designed to the exacting security requirements found in the most secure U.S. Government systems by adhering to the National Institute of Science and Technology (NIST) 800-53 high-impact controls. AOSENTM is capable of quickly and securely tailoring applications to client needs and currently hosts a wide range of applications such as probabilistic models for a fertility clinic and an Integrated Early Warning system for the US Air Force.
 ## 01.1. 	ALQIMI's Open Standards Environment
@@ -19,14 +23,14 @@ Quickly and inexpensively built tailored applications. Your business and mission
 Quickly and inexpensively modernize current applications and infrastructure. Our staff of operators, engineers, analysts, and developers can work with you to determine the best way to modernize your infrastructure and applications.
 By moving existing monolithic systems to microservice-based, cloud-hosted systems, organizations can achieve myriad benefits:
  
-* Reduced costs <br>
-* Increased security <br>
-* Faster release speeds <br>
-* Simplified data structure <br>
-* Improved resilience <br>
-* Increased interoperability <br>
-* Extended Access <br>
-* More in-line AI and analytics <br>
-* Reduced complexity <br>
-* Increased business agility <br>
+* Reduced costs
+* Increased security 
+* Faster release speeds
+* Simplified data structure 
+* Improved resilience 
+* Increased interoperability 
+* Extended Access 
+* More in-line AI and analytics 
+* Reduced complexity 
+* Increased business agility
  
